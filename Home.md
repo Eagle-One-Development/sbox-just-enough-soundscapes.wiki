@@ -5,8 +5,8 @@ In this Wiki we will go over everything that is needed to Install Just Enough So
 To start using Just Enough Soundscapethere are two ways to add them to your addons.
 
 
-1. ## [Install it Manually using the current-release branch](Install%20Manually.md)
-2. ## [Install it using Git Submodules (**Recommended**)](Install%20Submodule.md)
+1. ### [Install it Manually using the current-release branch](Install%20Manually.md)
+2. ### [Install it using Git Submodules (**Recommended**)](Install%20Submodule.md)
 
 
 # Usage
@@ -23,6 +23,6 @@ that is likely the issue if its outside of it.
 
 ## Now that everything works. lets get to the juicy part.
 
-- ### [Hammer Setup](Hammer%20Setup.md)
-- ### [Soundscape Asset File](Sndscape%20Asset%20File.md)
-- ### [Enity List and explanations](Entities.md)
+- ### [Hammer Setup](wiki/Hammer%20Setup.md)
+- ### [Soundscape Asset File](wiki/Sndscape%20Asset%20File.md)
+- ### [Enity List and explanations](wiki/Entities.md)

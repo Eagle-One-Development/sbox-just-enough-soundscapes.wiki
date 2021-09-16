@@ -11,7 +11,7 @@
 ## 2. Adding the Submodule
 Use the Git statement:
 ```console
-git submodule add -b current-release https://github.com Eagle-One-Development/sbox-just-enough-soundscapes code/subfolder
+git submodule add -b current-release https://github.com/Eagle-One-Development/sbox-just-enough-soundscapes code/subfolder
 ```
 
 >replace `code/subfolder` with your subfolder you want to use 

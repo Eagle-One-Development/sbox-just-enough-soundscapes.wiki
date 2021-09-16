@@ -6,7 +6,7 @@ To start using Just Enough Soundscapethere are two ways to add them to your addo
 
 
 1. ### [Install it Manually using the current-release branch](Install%20Manually)
-2. ### [Install it using Git Submodules (**Recommended**)](Install using git submodules)
+2. ### [Install it using Git Submodules (**Recommended**)](Install%20Using%20Git%20submodules)
 
 
 # Usage

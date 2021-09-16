@@ -23,6 +23,6 @@ that is likely the issue if its outside of it.
 
 ## Now that everything works. lets get to the juicy part.
 
-- ### [Hammer Setup](wiki/Hammer%20Setup.md)
-- ### [Soundscape Asset File](wiki/Sndscape%20Asset%20File.md)
-- ### [Enity List and explanations](wiki/Entities.md)
+- ### [Hammer Setup](Hammer%20Setup)
+- ### [Soundscape Asset File](Sndscape%20Asset%20File)
+- ### [Enity List and explanations](Entities.md)

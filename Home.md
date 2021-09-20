@@ -5,14 +5,14 @@ In this Wiki we will go over everything that is needed to Install Just Enough So
 To start using Just Enough Soundscapethere are two ways to add them to your addons.
 
 
-1. ### [Install it Manually using the current-release branch](Install%20Manually)
-2. ### [Install it using Git Submodules (**Recommended**)](Install%20Using%20Git%20submodules)
+1. ### [Install it using Git Submodules](Install-0Using-Git-submodules)
+2. ### [Install it Manually using the current-release branch](Install-Manually)
 
 
 # Usage
 
 If you followed the Pages on how to Install it. Everything should work now.
-But to be actually sure that everything works as indented type in the console:
+But to be actually sure that everything works as intended type in the console:
 `jess_` and then it should autofill `jess_debugsoundscapes`
 
 If that didn't happen then it likely didn't compile correctly.
@@ -23,6 +23,6 @@ that is likely the issue if its outside of it.
 
 ## Now that everything works. lets get to the juicy part.
 
-- ### [Hammer Setup](Hammer%20Setup)
-- ### [Soundscape Asset File](Sndscape%20Asset%20File)
+- ### [Hammer Setup](Hammer-Setup)
+- ### [Soundscape Asset File](Sndscape-Asset-File)
 - ### [Enity List and explanations](Entities)

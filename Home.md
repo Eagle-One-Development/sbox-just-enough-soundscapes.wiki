@@ -5,7 +5,7 @@ In this Wiki we will go over everything that is needed to Install Just Enough So
 To start using Just Enough Soundscapethere are two ways to add them to your addons.
 
 
-1. ### [Install it using Git Submodules](Install-0Using-Git-submodules)
+1. ### [Install it using Git Submodules](Install-Using-Git-submodules)
 2. ### [Install it Manually using the current-release branch](Install-Manually)
 
 
